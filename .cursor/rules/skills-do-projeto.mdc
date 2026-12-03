@@ -1,0 +1,15 @@
+---
+description: Obriga o uso de Superpowers e das skills do Matt Pocock neste projeto
+alwaysApply: true
+---
+
+# Skills do projeto
+
+Antes de planejar, implementar, depurar ou revisar, leia a skill que cabe e siga o arquivo dela. A regra completa está em `docs/regras/skills.md`.
+
+- O que construir ainda não está na spec: skill `grill-with-docs` em `.agents/skills/grill-with-docs/SKILL.md`.
+- Construir o que a spec já aceitou: Superpowers, começando por `writing-plans` e `test-driven-development`.
+- Bug: Superpowers `systematic-debugging`.
+- A pessoa chamou uma skill pelo nome: siga só essa skill.
+
+Antes de uma skill de engenharia, leia `docs/agents/issue-tracker.md`, `docs/agents/triage-labels.md` e `docs/agents/domain.md`. A spec fica em `docs/spec/`. Não crie `GLOSSARY.md` nem `docs/adr/` vazios. Eles nascem quando um termo ou uma decisão fechar.
